@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>D-ID Agent</title>
+    <meta name="color-scheme" content="light dark" />
+    <style>
+      html,body,#did { margin:0; height:100%; width:100%; overflow:hidden; background:#000; }
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <!-- The container the widget will attach to -->
+    <div id="did"></div>
+
+    <!-- D-ID widget. Replace placeholders below. The client key is safe to expose when you've set Allowed Domains. -->
+    <script type="module"
+      src="https://agent.d-id.com/v2/index.js"
+      data-name="did-agent"
+      data-mode="full"
+      data-client-key="YXV0aDB8Njg2Zjc3ZDIzNGJjNTE2YmRkNDA3ZWI4OnViMkFXbkx0YndsZlJSS1phQmNhMg"
+      data-agent-id="v2_agt_kvFlorER"
+      data-target-id="did"
+      data-monitor="true">
+    </script>
+  </body>
+</html>
